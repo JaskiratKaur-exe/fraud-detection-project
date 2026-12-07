@@ -1,0 +1,12 @@
+# Virtual environment (recreated using requirements.txt)
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter auto-save checkpoints
+.ipynb_checkpoints/
+
+# VS Code personal settings
+.vscode/
