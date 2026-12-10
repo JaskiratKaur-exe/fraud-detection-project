@@ -1,0 +1,7 @@
+Model,Features,F1 (%),PR-AUC (%),False alarms,Missed fraud
+Logistic Regression,Safe (before only),76.4006791171477,84.43705896972443,135,4
+Logistic Regression,Full (+ after balances),77.85467128027682,92.69326381181506,124,4
+Random Forest,Safe (before only),98.9010989010989,99.25826873987118,1,4
+Random Forest,Full (+ after balances),98.9010989010989,99.26432843042181,1,4
+XGBoost,Safe (before only),98.9010989010989,99.30980076983286,1,4
+XGBoost,Full (+ after balances),98.9010989010989,99.33332619593249,1,4
