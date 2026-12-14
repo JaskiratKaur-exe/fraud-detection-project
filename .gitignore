@@ -6,7 +6,7 @@ __pycache__/
 *.pyc
 
 # Jupyter auto-save checkpoints
-.ipynb_checkpoints/
+.ipynb_checkpoints/git init
 
 # VS Code personal settings
 .vscode/
