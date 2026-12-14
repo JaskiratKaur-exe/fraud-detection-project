@@ -34,6 +34,8 @@ Tested with Python 3.14.3.
 ## How to Run
 **Notebook:** open `notebooks/fraud_detection.ipynb` in VS Code, select the `venv` kernel, click **Run All**.
 
+**Web page:** `streamlit run app/app.py`, then open http://localhost:8501
+
 **Fraud checker (one transaction):**
 ```powershell
 python src/predict.py --type TRANSFER --amount 181 --oldbalanceOrg 181 --oldbalanceDest 0
